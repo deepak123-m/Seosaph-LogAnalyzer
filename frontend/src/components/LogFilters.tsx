@@ -83,7 +83,7 @@ export const LogFilters = ({
           onClick={onRefresh}
           className="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 text-white font-semibold text-sm rounded-md shadow hover:bg-indigo-700 transition focus:outline-none focus:ring-2 focus:ring-indigo-500"
         >
-          <RefreshCcw size={16} /> Refresh
+          <RefreshCcw size={16} /> Refreshs
         </button>
       </div>
     </div>
